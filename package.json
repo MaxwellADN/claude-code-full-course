@@ -1,0 +1,13 @@
+{
+  "name": "faceless",
+  "version": "1.0.0",
+  "description": "CLI that renders one faceless MP4",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
